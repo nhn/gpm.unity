@@ -18,7 +18,7 @@ Check the service list from Manager, while you install, remove, or update servic
 
 ### Unity Support Version
 
-* 2018.4.0 or higher
+* 2022.3.62 or higher
 
 ## 🔨 Usage
 

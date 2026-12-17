@@ -2,6 +2,15 @@
 
 🌏 [한국어](ReleaseNotes.md)
 
+## 2.3.0
+
+### Date
+
+* 2026.12.18
+
+### Updated
+* Improved stability
+
 ## 2.2.6
 
 ### Date
