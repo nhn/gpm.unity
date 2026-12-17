@@ -2,6 +2,18 @@
 <noticeInfo>
     <noticeList>
         <notice>
+            <text>NOTICE_TEXT_4</text>
+            <url>NOTICE_LINK_4</url>
+            <timeInfo>
+                <startTime>2026-12-18 00:00</startTime>
+                <endTime>2027-01-18 23:59</endTime>
+                <day>
+                    <start>00</start>
+                    <end>24</end>
+                </day>
+            </timeInfo>
+        </notice>
+        <notice>
             <text>NOTICE_TEXT_1</text>
             <url>NOTICE_LINK_1</url>
             <timeInfo>

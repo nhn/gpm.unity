@@ -2,6 +2,15 @@
 
 🌏 [English](ReleaseNotes.en.md)
 
+## 2.3.0
+
+### Date
+
+* 2026.12.18
+
+### Updated
+* 내부 코드 개선
+
 ## 2.2.6
 
 ### Date

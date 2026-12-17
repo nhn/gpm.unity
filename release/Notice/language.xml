@@ -46,5 +46,19 @@
                 <en>https://github.com/nhn/gpm.unity/blob/main/docs/Manager/ReleaseNotes.en.md</en>
             </language>
         </string>
+        <string>
+            <key>NOTICE_TEXT_4</key>
+            <language>
+                <ko>GPM Manager 2.3.0부터 Unity 2022.3.62 이상을 지원합니다.</ko>
+                <en>GPM Manager 2.3.0 supports Unity 2022.3.62 or later.</en>
+            </language>
+        </string>
+        <string>
+            <key>NOTICE_LINK_4</key>
+            <language>
+                <ko>https://github.com/nhn/gpm.unity/blob/main/docs/Manager/ReleaseNotes.md</ko>
+                <en>https://github.com/nhn/gpm.unity/blob/main/docs/Manager/ReleaseNotes.en.md</en>
+            </language>
+        </string>
     </list>
 </multilanguage>
