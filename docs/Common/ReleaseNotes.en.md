@@ -2,6 +2,20 @@
 
 🌏 [한국어](ReleaseNotes.md)
 
+## 2.5.0
+
+### Date
+
+* 2026.12.17
+
+### Changed
+* Changed the minimum supported Unity version to 2022.3.62.
+
+### Updated
+* Improved error handling.
+* Moved third-party notices to LICENSE.md and THIRD_PARTY_NOTICES.md.
+* Improved internal logic.
+
 ## 2.4.0
 
 ### Date
